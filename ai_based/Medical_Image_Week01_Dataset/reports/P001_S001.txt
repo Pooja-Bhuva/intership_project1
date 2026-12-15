@@ -1,0 +1,10 @@
+Patient ID: P001
+Study ID: S001
+Modality: X-Ray
+
+Sample Finding Label: Synthetic chest X-ray placeholder
+
+Report Note:
+Illustrative placeholder only. Not a real patient image or diagnostic finding.
+
+Educational dataset only. This is not a clinical report and must not be used for diagnosis, treatment, or medical decision-making.
