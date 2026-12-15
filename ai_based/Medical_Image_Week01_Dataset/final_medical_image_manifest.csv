@@ -1,5 +1,0 @@
-patient_id,study_id,modality,findings,image_path,report_path,image_available,report_available,paired,finding_available
-P001,S001,X-Ray,Synthetic chest X-ray placeholder,images/P001_S001.png,reports/P001_S001.txt,True,True,True,True
-P002,S002,CT,Synthetic CT placeholder,images/P002_S002.png,reports/P002_S002.txt,True,True,True,True
-P003,S003,MRI,Synthetic brain MRI placeholder,images/P003_S003.png,reports/P003_S003.txt,True,True,True,True
-P004,S004,MRI,Synthetic knee MRI placeholder,images/P004_S004.png,reports/P004_S004.txt,True,True,True,True
